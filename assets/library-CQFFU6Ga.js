@@ -1,0 +1,1 @@
+import{t}from"./career-DU7NAbTK.js";import{Vt as e,nn as n}from"./index-DqU5OUgj.js";var r=()=>{let n=new Map;for(let r of[t,...e().packs])for(let t of Array.isArray(r.careers)?r.careers:[])n.set(t.id,t);return[...n.values()]},i=()=>(n(t=>t.packs),r()),a=t=>{let e=t.replace(/^career:/,``);return r().flatMap(t=>t.cases).find(t=>t.id===e)?.title};export{i as n,a as t};
